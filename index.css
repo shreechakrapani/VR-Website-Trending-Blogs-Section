@@ -1,0 +1,35 @@
+.mainhead {
+    font-weight: 600;
+    color: #1f2933;
+    font-family: "Roboto";
+}
+
+.cardimg {
+    height: 25vh;
+    width: 100%;
+}
+
+.cardhead {
+    color: #959ead;
+    font-size: 18px;
+}
+
+.cardpara {
+    color: #323f4b;
+    font-size: 20px;
+}
+
+.cardlink {
+    color: #1754a1;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.buton {
+    background-color: #1754a1;
+    color: white;
+    border-width: 0px;
+    height: 40px;
+    width: 150px;
+    border-radius: 5px;
+}
