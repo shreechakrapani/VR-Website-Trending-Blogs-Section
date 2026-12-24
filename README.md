@@ -1,2 +1,2 @@
 # VR-Website-Trending-Blogs-Section
-VR Website Trending Blogs Section project
+A responsive VR website featuring a trending blogs section with engaging content, modern design, and an immersive virtual reality theme.
